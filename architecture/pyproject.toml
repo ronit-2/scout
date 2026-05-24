@@ -1,0 +1,16 @@
+[project]
+name = "architecture"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.136.3",
+    "jinja2>=3.1.6",
+    "mcp>=1.27.1",
+    "python-dotenv>=1.1.1",
+    "python-multipart>=0.0.29",
+    "scalekit-sdk-python>=2.10.0",
+    "sentence-transformers>=5.5.1",
+    "uvicorn>=0.47.0",
+]
